@@ -1,3 +1,4 @@
+-c constraints.txt
 --pre
 # Core
 yt-dlp>=2026.8.30.232658.dev0
