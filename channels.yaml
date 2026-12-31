@@ -8,7 +8,6 @@ channels:
     tiktok_username: "thejacquelin"
     youtube_channel_name: "thejacquelin"
     # The Google account that owns this YouTube channel (given at onboarding).
-    owner_email: "thejacquelinn@gmail.com"
     # No fixed_title - the TikTok caption is used as the YouTube title.
     google_credentials_file: "credentials/channel_13_client_secret.json"
     oauth_token_file: "tokens/channel_13_token.json"
